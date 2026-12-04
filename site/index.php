@@ -52,7 +52,7 @@ EOF;
     
     $customSideContent .= <<<EOF
     <div class="sideFunFact window">
-    <h4 style="text-align: center"><a href="https://www.last.fm/user/Sterophonick"><img class="headerIcon" width="32px" height="32px" src="/assets/img/home/lfm.png"></a> Last played:</h4>
+    <h4 style="text-align: center"><a href="https://listenbrainz.org/user/Sterophonick/"><img class="headerIcon" width="32px" height="32px" src="/assets/img/home/lb.png"></a> Last played:</h4>
     EOF;
     
     $customSideContent .= '<a id="lastFmLink" href="' . $lastFmData[4] . '" style="color: white; font-style: normal; text-decoration: none;">';
