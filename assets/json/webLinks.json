@@ -930,6 +930,12 @@
                 "link": "https://cookies-bustle.net/",
                 "desc": "Fan site for downloads and patches relating to a point and click adventure by the name <i>Cookie's Bustle</i>.",
                 "favicon": "bustle"
+            },
+            {
+                "name": "Octal's Xbox 360 Identification Wizard",
+                "link": "https://octal450.github.io/identify/",
+                "desc": "Useful site for identifying which Xbox 360 model you have!",
+                "favicon": "octal"
             }
         ]
     },
