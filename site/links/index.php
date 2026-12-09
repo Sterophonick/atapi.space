@@ -63,9 +63,7 @@ Other internet creatures!<br/>
 <div id="buttons" class="buttonCollection" style="width: 100%; margin: auto; font-size:0%">
 <a href="https://ashiecorner.xyz"><img src="/assets/img/buttons/ashie404.gif"></a>
 <a href="https://zencorner.xyz"><img src="/assets/img/buttons/zenithneko.gif"></a>
-<a href="https://elizafox.space/"><img src="/assets/img/buttons/elizafox.png"></a>
 <a href="https://zenthefox.online/"><img src="/assets/img/buttons/zennow.gif"></a>
-<a href="https://tauon.dev/" target="_blank"><img src="/assets/img/buttons/lily.png" alt="lily" width="88" height="31" style="image-rendering: pixelated" title="do hotlink my button!"/></a>
 <a href="https://bee.movie/"><img src="/assets/img/buttons/beebadge.png" title="<3"></a>
 <a href="https://ry.cd-rom.net/"><img src="/assets/img/buttons/ryfox.png"></a>
 <a href="https://pivotman319-owo.github.io/"><img src="/assets/img/buttons/pivotman.png"></a>

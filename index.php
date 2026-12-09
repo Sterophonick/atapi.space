@@ -72,16 +72,12 @@
 
                     <a href="https://aquamarine.gay/"><img alt="A web button that says 'Aquamarine's Aquarium' with an image of a light blue creature, with yellow accents, purple hair, and a maroon coat, that is an anthropomorphic axolotl and a cat." src="/assets/img/buttons/aqua.gif" title="A web button that says 'Aquamarine's Aquarium' with an image of a light blue creature, with yellow accents, purple hair, and a maroon coat, that is an anthropomorphic axolotl and a cat." style="image-rendering: pixelated;"></a>
 
-                    <a href="https://tauon.dev/" target="_blank">
-                    <img src="/assets/img/buttons/lily.png" alt="lily" width="88" height="31" style="image-rendering: pixelated" title="do hotlink my button!"/></a>
-
                     <a href="https://kokoscript.com"><img src="/assets/img/buttons/kokoscript.gif"></a>
 
                     <a href="https://bee.movie/"><img src="/assets/img/buttons/beebadge.png" title="<3"></a>
                     <a href="https://ry.cd-rom.net/"><img src="/assets/img/buttons/ryfox.png"></a>
                     <a href="https://pivotman319-owo.github.io/"><img src="/assets/img/buttons/pivotman.png"></a>
 
-                    <a href="https://elizafox.space/"><img src="/assets/img/buttons/elizafox.png"></a>
                     <a href="https://zenthefox.online/"><img src="/assets/img/buttons/zennow.gif"></a>
 
                     <a href="https://kaleidosium.my.id/"><img src="/assets/img/buttons/dania.png"></a>

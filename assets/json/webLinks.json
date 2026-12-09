@@ -35,8 +35,8 @@
             },
             {
                 "name": "Xenia",
-                "link": "https://xenia.jp/",
-                "desc": "Homepage for Xenia, the Xbox 360 Research Emulator.",
+                "link": "https://github.com/xenia-canary/xenia-canary",
+                "desc": "Repository for Xenia Canary, the experimental branch of the upstream Xbox 360 emulator.",
                 "favicon": "xenia"
             },
             {
@@ -164,12 +164,6 @@
                 "link": "http://www.leningrad.su/museum/",
                 "desc": "Sergei Frolov's Soviet digital electronics museum.",
                 "favicon": "leningrad"
-            },
-            {
-                "name": "ticalc.org",
-                "link": "http://www.ticalc.org",
-                "desc": "Hacking community and file hosting for legacy Texas Instruments calculators.",
-                "favicon": "ticalc"
             },
             {
                 "name": "Telnet BBS Guide",
@@ -441,6 +435,12 @@
                 "link": "https://www.retrodotcards.com/",
                 "desc": "Purchaseable e-Reader cards for the Game Boy Advance!",
                 "favicon": "retrodotcards"
+            },
+            {
+                "name": "ticalc.org",
+                "link": "http://www.ticalc.org",
+                "desc": "Hacking community and file hosting for legacy Texas Instruments calculators.",
+                "favicon": "ticalc"
             }
         ]
     },
