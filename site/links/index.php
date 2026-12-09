@@ -28,7 +28,7 @@ include $_SERVER['DOCUMENT_ROOT'] . '/includes/linksCode.php';
     <col width="320px" />
 
     <tr>
-    <td><a href="emu/">Emulation / Retrogaming</a><br />MAME and mGBA. No other emulators allowed.<br /></td>
+    <td><a href="emu/">Retrogaming / Retrocomputing</a><br />Amiga 1000. No other computers allowed.<br /></td>
     <td><a href="linux/">Linux</a><br />Linux-related news and links.<br /></td>
     </tr>
 

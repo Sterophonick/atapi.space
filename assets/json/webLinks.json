@@ -1,7 +1,7 @@
 {
     "emu": {
-        "name": "Emulation / Retrogaming",
-        "desc": "Become a fellow understander or even an enjoyer of old tech!",
+        "name": "Retrogaming / Retrocomputing",
+        "desc": "I said Amiga 1000. Anything else and I explode.",
         "entries": [
             {
                 "name": "mGBA",
@@ -148,7 +148,7 @@
                 "favicon": "mamehaze"
             },
             {
-                "name": "The Hercules System/370, ESA/390, and z/Architecture Emulator",
+                "name": "The Hercules System/370 and etc Emulator",
                 "link": "http://www.hercules-390.eu/",
                 "desc": "Self-explanatory. Source code and documentation of the Hercules emulator for emulating various IBM mainframes.",
                 "favicon": "hercules"
@@ -242,6 +242,24 @@
                 "link": "https://amigan.1emu.net/releases/",
                 "desc": "Home of the WinArcadia emulator, as well as various other documentation and games for Signetics 2650 machines.",
                 "favicon": "amigan"
+            },
+            {
+                "name": "OldVersion.com",
+                "link": "https://www.oldversion.com/",
+                "desc": "A fantastic archive of old versions of common software, great for retro computers especially those running Windows.",
+                "favicon": "oldversion"
+            },
+            {
+                "name": "WinWorld",
+                "link": "https://winworldpc.com/home",
+                "desc": "Archives of OS images, 2000 and before. Useful for locating old Windows ISOs.",
+                "favicon": "winworld"
+            },
+            {
+                "name": "WinWorld",
+                "link": "https://winworldpc.com/home",
+                "desc": "Archives of OS images, 2000 and before. Useful for locating old Windows ISOs.",
+                "favicon": "winworld"
             }
         ]
     },
@@ -737,6 +755,36 @@
                 "link": "https://thevintageweb.com/",
                 "desc": "Take me to a vintage website, please!",
                 "favicon": "vintageweb"
+            },
+            {
+                "name": "The Restart Page",
+                "link": "http://www.therestartpage.com/",
+                "desc": "Simulations of shutdown/reboot sequences from various operating systems, all in your browser!",
+                "favicon": "restart"
+            },
+            {
+                "name": "Just F***ing Send It",
+                "link": "https://jfsendit.com/",
+                "desc": "Instant browser-based P2P file transfer. No servers, no nothing.",
+                "favicon": "jfsendit"
+            },
+            {
+                "name": "<code>T e r m i n a l 0 0</code>",
+                "link": "https://angusnicneven.com/",
+                "desc": "Weird, sprawling, unsettling art project / personal website of Angus Nicneven.",
+                "favicon": "t00"
+            },
+            {
+                "name": "Consent-O-Matic",
+                "link": "https://github.com/cavi-au/Consent-O-Matic",
+                "desc": "Browser extension that automatically fills out GDPR privace banners for you.",
+                "favicon": "github"
+            },
+            {
+                "name": "404PageFound",
+                "link": "https://www.404pagefound.com/",
+                "desc": "Active Web 1.0 websites",
+                "favicon": "default"
             }
         ]
     },
