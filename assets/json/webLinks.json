@@ -254,14 +254,7 @@
                 "link": "https://winworldpc.com/home",
                 "desc": "Archives of OS images, 2000 and before. Useful for locating old Windows ISOs.",
                 "favicon": "winworld"
-            },
-            {
-                "name": "WinWorld",
-                "link": "https://winworldpc.com/home",
-                "desc": "Archives of OS images, 2000 and before. Useful for locating old Windows ISOs.",
-                "favicon": "winworld"
             }
-        ]
     },
     
     "homebrew": {
@@ -777,7 +770,7 @@
             {
                 "name": "Consent-O-Matic",
                 "link": "https://github.com/cavi-au/Consent-O-Matic",
-                "desc": "Browser extension that automatically fills out GDPR privace banners for you.",
+                "desc": "Browser extension that automatically fills out GDPR privacy banners for you.",
                 "favicon": "github"
             },
             {
@@ -785,6 +778,12 @@
                 "link": "https://www.404pagefound.com/",
                 "desc": "Active Web 1.0 websites",
                 "favicon": "default"
+            },
+            {
+                "name": "Madden GIFerator",
+                "link": "https://www.teamcrafters.net/gif",
+                "desc": "Community rebuild of #maddenGIFERATOR, for creating humorous reaction images based on animations of players from Madden NFL 15.",
+                "favicon": "madden"
             }
         ]
     },
