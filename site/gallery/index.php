@@ -1205,6 +1205,10 @@ echo constructPageHeader("Atapi's Domain! :: Gallery");
             <a href="/assets/img/gallery/pivot_jobs.png"><img loading="lazy" class="galleryImg" src="/assets/img/gallery/thumbs/pivot_jobs_thumb.jpg"></a>
             <p>October 2025</br>I'M STEVE JOBS, JAILBREAK MY PHONE<br/><a href="/assets/img/gallery/pivot_jobs_alt.png">Alternate</a></p>
         </td>
+        <td>
+            <img loading="lazy" class="galleryImg" src="/assets/img/gallery/pivot_sillyAtapi_clothed_shorts.png">
+            <p>December 2026</br>FENT<br/><a href="/files/just add fent.7z">Alternates</a></p>
+        </td>
     </tr>
 </table>
 
