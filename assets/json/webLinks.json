@@ -785,6 +785,12 @@
                 "link": "https://www.teamcrafters.net/gif",
                 "desc": "Community rebuild of #maddenGIFERATOR, for creating humorous reaction images based on animations of players from Madden NFL 15.",
                 "favicon": "madden"
+            },
+            {
+                "name": "Wide Gamut Tests",
+                "link": "https://www.wide-gamut.com/test/",
+                "desc": "Tests for seeing if your monitor/browser supports wide color gamuts and HDR. Not fully working on Gecko/Wayland.",
+                "favicon": "wide-gamut"
             }
         ]
     },

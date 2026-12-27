@@ -101,7 +101,7 @@ It's been really hard to come with things this time around, open source has been
 <h2 id="p10">Marathon Recompiled</h2>
 <p>
     Based on work done for Unleashed Recompiled, <i>Sonic the Hedgehog (2006)</i> has gotten much of the same treatment, with a new <a href="https://github.com/sonicnext-dev/marathonrecomp">PC port</a> created from the Xbox 360 release of the game, sporting many of the same improvements as Unleashed while still taking preservation seriously. It's still a buggy mess, but this should make it less of a pain to play overall. If you want to, for some reason. 
-</p>
+</p><br/>
 
 <h2 id="p11">Steam Hardware</h2>
 <p>
