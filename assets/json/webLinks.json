@@ -791,6 +791,12 @@
                 "link": "https://www.wide-gamut.com/test/",
                 "desc": "Tests for seeing if your monitor/browser supports wide color gamuts and HDR. Not fully working on Gecko/Wayland.",
                 "favicon": "wide-gamut"
+            },
+            {
+                "name": "Theodore's Thick Coins",
+                "link": "https://thick-coins.net/",
+                "desc": "Satirical website for collectible \"Thnickels\" and other thick coins.",
+                "favicon": "thick-coins"
             }
         ]
     },
